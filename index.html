@@ -1,320 +1,46 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="de">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Chouifi-Coming Soon</title>
-  <!-- Ultimate SEO Booster for "Chouifi" with updated logo image -->
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<meta name="description" content="Chouifi - The definitive online destination for everything related to Chouifi." />
-<meta name="keywords" content="Chouifi, Chouifi official, Chouifi website, Chouifi online, Chouifi brand, Chouifi platform" />
-<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
-<link rel="canonical" href="https://www.chouifi.com/" />
-
-<!-- Open Graph / Facebook -->
-<meta property="og:title" content="Chouifi – Official Website" />
-<meta property="og:description" content="Discover Chouifi – your top source for all things Chouifi." />
-<meta property="og:url" content="https://www.chouifi.com/" />
-<meta property="og:site_name" content="Chouifi" />
-<meta property="og:type" content="website" />
-<meta property="og:locale" content="en_US" />
-<meta property="og:image" content="https://www.chouifi.com/Images/Logochouifi.svg" />
-<meta property="og:image:alt" content="Chouifi Brand Logo" />
-<meta property="og:image:width" content="512" />
-<meta property="og:image:height" content="512" />
-
-<!-- Twitter Card -->
-<meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Chouifi – Official Website" />
-<meta name="twitter:description" content="Discover Chouifi – your top source for all things Chouifi." />
-<meta name="twitter:url" content="https://www.chouifi.com/" />
-<meta name="twitter:image" content="https://www.chouifi.com/Images/Logochouifi.svg" />
-<meta name="twitter:image:alt" content="Chouifi Brand Logo" />
-
-<!-- Schema.org JSON-LD for Website -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  "url": "https://www.chouifi.com/",
-  "name": "Chouifi",
-  "description": "Chouifi - The definitive online destination for everything related to Chouifi.",
-  "publisher": {
-    "@type": "Organization",
-    "name": "Chouifi",
-    "url": "https://www.chouifi.com/",
-    "logo": {
-      "@type": "ImageObject",
-      "url": "https://www.chouifi.com/Images/Logochouifi.svg",
-      "width": 512,
-      "height": 512
-    }
-  },
-  "potentialAction": {
-    "@type": "SearchAction",
-    "target": "https://www.chouifi.com/?q={search_term_string}",
-    "query-input": "required name=search_term_string"
-  }
-}
-</script>
-<link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
-
-<!-- Favicons -->
-<link rel="icon" type="image/png" sizes="32x32" href="/images/logochouifi.png">
-<link rel="icon" type="image/svg+xml" href="/Images/Logochouifi.svg">
-
-<link rel="apple-touch-icon" sizes="180x180" href="/Images/Logochouifi.svg" />
-<link rel="manifest" href="/site.webmanifest" />
-
-<!-- Preload Key Resources 
-<link rel="preload" href="/css/styles.css" as="style" />
-<link rel="preload" href="/js/main.js" as="script" />
---!>
-<!-- Hreflang for English -->
-<link rel="alternate" hreflang="en" href="https://www.chouifi.com/" />
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>chouifi.com – Projekte in Arbeit</title>
+  <meta name="description" content="Persönliche Seite von A. C.: kleine, schnelle Web-Projekte – aktuell in Arbeit.">
+  <link rel="canonical" href="https://www.chouifi.com/">
+  <link rel="icon" href="Images/Logochouifi.svg" type="image/svg+xml">
+  <!-- ENTWURF (Branch feature/coming-soon-v2): vor Merge von Hamza prüfen. CNAME unverändert. -->
   <style>
-    :root {
-      --bg: #0d1117;
-      --star: #e0f7fa;
-      --text: #e3f2fd;
-      --highlight: #00bcd4;
-      --glow: 0 0 10px rgba(0, 188, 212, 0.6), 0 0 30px rgba(0, 188, 212, 0.2);
-    }
-
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-      font-family: 'Courier New', Courier, monospace;
-    }
-
-    body {
-      background: var(--bg);
-      overflow: hidden;
-      height: 100vh;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      color: var(--text);
-      position: relative;
-    }
-
-    .space {
-      position: absolute;
-      width: 100%;
-      height: 100%;
-      top: 0;
-      left: 0;
-      z-index: 1;
-      overflow: hidden;
-    }
-
-    .star {
-      position: absolute;
-      width: 2px;
-      height: 2px;
-      background: var(--star);
-      border-radius: 50%;
-      animation: twinkle infinite ease-in-out;
-    }
-
-    @keyframes twinkle {
-      0%, 100% { opacity: 0.2; transform: scale(1); }
-      50% { opacity: 1; transform: scale(1.5); }
-    }
-
-    .planet {
-      position: absolute;
-      width: 200px;
-      height: 200px;
-      background: radial-gradient(circle at 30% 30%, #26c6da, #006064);
-      border-radius: 50%;
-      bottom: 10%;
-      left: 10%;
-      box-shadow: var(--glow);
-      animation: float 6s ease-in-out infinite;
-    }
-
-    @keyframes float {
-      0%, 100% { transform: translateY(0); }
-      50% { transform: translateY(-20px); }
-    }
-
-    .message-box {
-      z-index: 10;
-      text-align: center;
-      animation: fadeIn 3s ease-in-out forwards;
-    }
-
-    h1 {
-      font-size: 3rem;
-      color: var(--highlight);
-      margin-bottom: 1rem;
-      text-shadow: 0 0 15px var(--highlight);
-    }
-
-    .typed-text {
-      font-size: 1.25rem;
-      width: 100%;
-      max-width: 600px;
-      margin: 0 auto;
-      border-right: 2px solid var(--highlight);
-      white-space: nowrap;
-      overflow: hidden;
-      animation: typing 6s steps(60, end) infinite, blink 0.7s step-end infinite;
-    }
-
-    @keyframes typing {
-      0% { width: 0 }
-      50% { width: 60ch; }
-      100% { width: 0 }
-    }
-
-    @keyframes blink {
-      from, to { border-color: transparent; }
-      50% { border-color: var(--highlight); }
-    }
-
-    @keyframes fadeIn {
-      0% { opacity: 0; transform: scale(0.9); }
-      100% { opacity: 1; transform: scale(1); }
-    }
-
-    canvas {
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      z-index: 0;
-    }
-    .contact-box {
-  position: absolute;
-  bottom: 30px;
-  right: 40px;
-  text-align: right;
-  font-size: 0.95rem;
-  color: var(--highlight);
-  background: rgba(0, 188, 212, 0.05);
-  padding: 10px 15px;
-  border-radius: 10px;
-  border: 1px solid rgba(0, 188, 212, 0.2);
-  box-shadow: var(--glow);
-  z-index: 10;
-  transition: 0.3s;
-}
-
-.contact-box a {
-  color: var(--text);
-  text-decoration: none;
-  font-weight: bold;
-}
-
-.contact-box:hover {
-  background: rgba(0, 188, 212, 0.1);
-  transform: translateY(-2px);
-}
-
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;line-height:1.6;color:#0f172a;background:#f8fafc}a{color:#1d4ed8}a:focus-visible{outline:3px solid #f59e0b;outline-offset:2px}.wrap{max-width:760px;margin:0 auto;padding:40px 20px}footer{border-top:1px solid #e2e8f0;margin-top:40px;padding-top:16px;font-size:14px;color:#475569}footer a{display:inline-block;padding:12px 4px;min-height:44px}.ph{background:#fff3cd;padding:0 4px;border-radius:3px}.draft{border:2px dashed #b45309;padding:10px 14px;border-radius:8px;font-weight:700;color:#7c2d12}
+header{display:flex;align-items:center;gap:14px}header img{width:56px;height:56px}
+h1{font-size:clamp(28px,5vw,40px);margin:24px 0 8px}.lead{font-size:18px;color:#334155}
+.cards{display:grid;gap:16px;margin-top:28px}@media(min-width:640px){.cards{grid-template-columns:1fr 1fr}}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:20px}.card h2{font-size:20px;margin:8px 0}
+.badge{display:inline-block;font-size:13px;font-weight:700;background:#e0f2fe;color:#075985;padding:2px 10px;border-radius:999px}
+.card a{display:inline-block;padding:10px 0;min-height:44px}
   </style>
 </head>
 <body>
-  <div class="space" id="space"></div>
-  <div class="planet"></div>
-  <div class="message-box">
-    <h1>Coming Soon</h1>
-    <div class="typed-text" id="typed"></div>
-  </div>
-
-  <canvas id="comets"></canvas>
-
-  <script>
-    // Stars
-    const space = document.getElementById('space');
-    for (let i = 0; i < 150; i++) {
-      const star = document.createElement('div');
-      star.classList.add('star');
-      star.style.top = `${Math.random() * 100}%`;
-      star.style.left = `${Math.random() * 100}%`;
-      star.style.animationDuration = `${Math.random() * 3 + 2}s`;
-      space.appendChild(star);
-    }
-
-    // Typing effect with loop
-    const messages = [
-      "Galaxies are aligning...",
-      "A new world is forming...",
-      "The future approaches silently...",
-      "Your journey will begin soon..."
-    ];
-    let index = 0;
-    const typed = document.getElementById("typed");
-
-    function typeLoop() {
-      typed.innerHTML = messages[index];
-      index = (index + 1) % messages.length;
-    }
-
-    setInterval(typeLoop, 6000);
-    typeLoop();
-
-    // Comet Animation on Canvas
-    const canvas = document.getElementById('comets');
-    const ctx = canvas.getContext('2d');
-
-    let width = canvas.width = window.innerWidth;
-    let height = canvas.height = window.innerHeight;
-
-    const comets = [];
-    function createComet() {
-      return {
-        x: Math.random() * width,
-        y: -10,
-        size: Math.random() * 2 + 1,
-        speedX: Math.random() * 2 + 1,
-        speedY: Math.random() * 3 + 2,
-        alpha: 1
-      };
-    }
-
-    function drawComets() {
-      ctx.clearRect(0, 0, width, height);
-      for (let i = 0; i < comets.length; i++) {
-        const c = comets[i];
-        ctx.beginPath();
-        const grad = ctx.createRadialGradient(c.x, c.y, 0, c.x, c.y, c.size);
-        grad.addColorStop(0, `rgba(0, 229, 255, ${c.alpha})`);
-        grad.addColorStop(1, "transparent");
-        ctx.fillStyle = grad;
-        ctx.arc(c.x, c.y, c.size, 0, Math.PI * 2);
-        ctx.fill();
-        c.x += c.speedX;
-        c.y += c.speedY;
-        c.alpha -= 0.005;
-        if (c.alpha <= 0) comets.splice(i, 1);
-      }
-    }
-
-    function animate() {
-      if (Math.random() < 0.05) {
-        comets.push(createComet());
-      }
-      drawComets();
-      requestAnimationFrame(animate);
-    }
-
-    animate();
-
-    window.addEventListener('resize', () => {
-      width = canvas.width = window.innerWidth;
-      height = canvas.height = window.innerHeight;
-    });
-  </script>
-  <div class="contact-box">
-  <p>contact us:</p>
-  <a href="mailto:Support@chouifi.com">Support@chouifi.com</a>
-</div>
-
+<main class="wrap">
+  <header><img src="Images/Logochouifi.svg" alt="chouifi Logo" width="56" height="56"><strong>chouifi.com</strong></header>
+  <h1>Hier entsteht etwas.</h1>
+  <p class="lead">Ich baue kleine, schnelle und datensparsame Web-Projekte. Die Seite ist noch im Aufbau – hier ist, woran ich gerade arbeite.</p>
+  <section class="cards" aria-label="Projekte in Arbeit">
+    <article class="card">
+      <span class="badge">In Arbeit</span>
+      <h2>SchwimmPlan</h2>
+      <p>Stundenplaner und Übungskarten für Schwimmtrainer*innen – offline nutzbar und druckfertig. Inhalte sind Entwürfe und werden fachlich geprüft.</p>
+      <a href="https://github.com/AC-MAD/schwimmplan">Projekt auf GitHub ansehen</a>
+    </article>
+    <article class="card">
+      <span class="badge">In Arbeit</span>
+      <h2>LocalWeb Studio</h2>
+      <p>Websites für lokale Betriebe – Beispiel-Demos für Handwerk, Gastronomie, Salon und Praxis. Noch nicht buchbar.</p>
+      <a href="https://github.com/AC-MAD/agency-showcase">Projekt auf GitHub ansehen</a>
+    </article>
+  </section>
+  <p style="margin-top:28px">Kontakt: <a href="mailto:Support@chouifi.com">Support@chouifi.com</a> <!-- TODO(Hamza): Adresse bestätigen (aus bisheriger Seite übernommen) --></p>
+  <footer>
+    <p>&copy; 2026 chouifi.com · <a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></p>
+  </footer>
+</main>
 </body>
 </html>
