@@ -11,7 +11,7 @@
     
     <script src="./AAMAROUSS Facility Managemen_files/saved_resource"></script>
     <script>
-        tailwind.config = {
+        if (window.tailwind) tailwind.config = {
             theme: {
                 extend: {
                     colors: {
@@ -79,8 +79,34 @@
                 <a href="#philosophie" class="hover:text-brand-accent transition-colors">Philosophie</a>
                 <a href="#kontakt" class="hover:text-brand-accent transition-colors">Kontakt</a>
             </div>
+            <button type="button" class="aam-menu-btn" id="aam-menu-btn" aria-label="Menü" aria-expanded="false" aria-controls="aam-mobile">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+        <div class="aam-mobile" id="aam-mobile" hidden>
+            <a href="#unternehmen">Unternehmen</a>
+            <a href="#expertise">Expertise</a>
+            <a href="#philosophie">Philosophie</a>
+            <a href="#kontakt">Kontakt</a>
         </div>
     </nav>
+    <style>
+        .aam-menu-btn { display: inline-flex; flex-direction: column; justify-content: center; gap: 5px; width: 44px; height: 44px; padding: 10px; background: transparent; border: 0; cursor: pointer; }
+        .aam-menu-btn span { display: block; height: 2px; background: #fff; border-radius: 2px; }
+        .aam-mobile { background: #0a1128; padding: 8px 24px 16px; border-top: 1px solid rgba(255,255,255,.1); }
+        .aam-mobile a { display: flex; align-items: center; min-height: 48px; color: #fff; font-size: 17px; border-bottom: 1px solid rgba(255,255,255,.08); }
+        .aam-mobile a:focus-visible, .aam-menu-btn:focus-visible { outline: 3px solid #d4af37; outline-offset: 2px; }
+        @media (min-width: 768px) { .aam-menu-btn, .aam-mobile { display: none !important; } }
+    </style>
+    <script>
+        (function () {
+            var btn = document.getElementById('aam-menu-btn'), panel = document.getElementById('aam-mobile');
+            function set(open) { panel.hidden = !open; btn.setAttribute('aria-expanded', open ? 'true' : 'false'); }
+            btn.addEventListener('click', function () { set(panel.hidden); });
+            panel.addEventListener('click', function (e) { if (e.target.tagName === 'A') set(false); });
+            document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !panel.hidden) { set(false); btn.focus(); } });
+        })();
+    </script>
 
     <header class="relative h-screen flex items-center hero-bg">
         <div class="max-w-7xl mx-auto px-6 w-full z-10 pt-20">
@@ -283,6 +309,8 @@
         });
 
         // Register ScrollTrigger
+        // GSAP files are not in the repo (saved-page folder missing): animate only if present
+        if (window.gsap && window.ScrollTrigger) {
         gsap.registerPlugin(ScrollTrigger);
 
         // Make elements visible before animating (to prevent layout jumps)
@@ -369,6 +397,7 @@
             { opacity: 0, y: 30 },
             { opacity: 1, y: 0, duration: 1, ease: "power2.out", delay: 0.2, scrollTrigger: { trigger: "footer", start: "top 85%" } }
         );
+        }
 
     </script>
 
